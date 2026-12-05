@@ -5,7 +5,7 @@ A lightweight Unix shell written in C from scratch, featuring a custom command p
 ## Features
 
 - **Interactive REPL**: Reads commands in a `[hrk-shell]>> ` prompt loop and handles `EOF` (`Ctrl+D`).
-- **Custom String & Environment Helpers**: Implemented string manipulation (`my_strcmp`, `my_strncmp`, `my_strlen`, `my_strcpy`, `my_strncpy`, `my_strdup`, `my_strchr`, `my_strtok`) and environment lookup (`my_getenv`) from scratch without relying on `<string.h>`.
+- **Custom String & Environment Helpers**: Implements string manipulation (`my_strcmp`, `my_strncmp`, `my_strlen`, `my_strcpy`, `my_strncpy`, `my_strdup`, `my_strchr`, `my_strtok`) and environment lookup (`my_getenv`) from scratch without relying on `<string.h>`.
 - **Built-in Commands**:
   - `pwd` — Print the current working directory.
   - `cd <path>` — Change the current working directory.
@@ -28,3 +28,27 @@ A lightweight Unix shell written in C from scratch, featuring a custom command p
 ├── helper_functions.c  # Custom string and environment utility functions
 ├── hrk_shell.h         # Shared headers and function prototypes
 └── Makefile            # Build configuration
+```
+
+## Build & Run
+
+### Prerequisites
+- `gcc`
+- `make`
+- A POSIX/Linux environment
+
+### Commands
+
+```bash
+# Build the shell (compiles with -Wall -Wextra -Werror)
+make
+
+# Run the shell
+./hrk_shell
+
+# Remove the compiled binary
+make fclean
+
+# Rebuild from scratch
+make re
+```
